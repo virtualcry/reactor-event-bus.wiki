@@ -3,9 +3,9 @@
 
 ##### **中文**
 * [数据路由](https://gitlab.yanzx-dev.cn/reactor/reactor-event-bus/wikis/routing-data.zh)
-* [发布订阅模型](https://gitlab.yanzx-dev.cn/reactor/reactor-event-bus/wikis/publish-subsribe.zh)
-* [请求应答模式](https://gitlab.yanzx-dev.cn/reactor/reactor-event-bus/wikis/request-reply.zh)
+* [发布订阅模型](https://github.com/virtualcry/reactor-event-bus/wiki/publish-subsribe.zh)
+* [请求应答模式](https://github.com/virtualcry/reactor-event-bus/wiki/request-reply.zh)
 ##### **English**
 * [Routing data](https://gitlab.yanzx-dev.cn/reactor/reactor-event-bus/wikis/routing-data.en)
-* [Publish/Subscribe](https://gitlab.yanzx-dev.cn/reactor/reactor-event-bus/wikis/publish-subsribe.en)
-* [Request/Reply](https://gitlab.yanzx-dev.cn/reactor/reactor-event-bus/wikis/request-reply.en)
+* [Publish/Subscribe](https://github.com/virtualcry/reactor-event-bus/wiki/publish-subsribe.en)
+* [Request/Reply](https://github.com/virtualcry/reactor-event-bus/wiki/request-reply.en)
